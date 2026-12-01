@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Bug Bounty 기록과 책임 있는 제보 원칙"
+title: "[Sample] Bug Bounty 샘플"
 description: "허가된 범위에서 보안 테스트를 수행하고 발견 내용을 문서화하는 기준."
 categories: [bug-bounty]
 tags: [bug-bounty, disclosure, security]
