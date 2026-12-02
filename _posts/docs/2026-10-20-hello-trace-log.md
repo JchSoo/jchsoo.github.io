@@ -3,7 +3,7 @@ layout: post
 title: "블로그의 시작"
 description: "그동안의 회고"
 categories: [docs]
-tags: [blog, introduction, github-pages]
+tags: [blog, introduction]
 ---
 
 ## 지금까지는

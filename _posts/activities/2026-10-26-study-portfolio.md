@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "[Sample]공모전과 자격증 준비 기록을 남기는 법"
+title: "[Sample]공모전, 자격증 샘플"
 description: "목표, 일정, 산출물, 회고를 연결해 학습 과정을 포트폴리오로 정리하는 방법."
 categories: [activities]
 tags: [portfolio, competition, certification]
