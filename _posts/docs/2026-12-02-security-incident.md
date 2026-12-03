@@ -3,7 +3,7 @@ layout: post
 title: "[나이츠프론티어] 최근 보안 사고 사례"
 description: "티빙, modular DS, Axios"
 categories: [docs]
-tags: [blog, introduction]
+tags: [나이츠프론티어, 보안사고사례]
 ---
 
 # 2026년 국내외 보안 사고 사례 분석 – TVING, Modular DS, Axios
